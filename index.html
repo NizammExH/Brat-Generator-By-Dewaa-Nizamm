@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brat Generator - Dewaa Nizamm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="brat.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <h1>Brat Generator</h1>
+            </div>
+            <p class="subtitle">Buat Teks Anda Sesuai Kemauan Anda Dan Ini Sangatt Mudahh!</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2 class="section-title"><i class="fas fa-lightbulb"></i> Masukkan Ide Brat!</h2>
+                
+                <div class="input-group">
+                    <label for="meme-text">Teks Masukkan Teks Ide Brat Anda :</label>
+                    <textarea id="meme-text" placeholder="Ketik ide brat Anda di sini...">Selamat Pagi!</textarea>
+                </div>
+                
+                <div class="button-group">
+                    <button class="create-btn" id="create-btn">
+                        <i class="fas fa-hammer"></i> Buat Brat
+                    </button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <h2 class="section-title"><i class="fas fa-image"></i> Hasil Brat</h2>
+                
+                <div class="image-container" id="image-container">
+                    <div class="placeholder" id="placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    
+                    <div class="loading" id="loading">
+                        <div class="loading-spinner"></div>
+                        <p>Sedang membuat brat...</p>
+                    </div>
+                    
+                    <img id="meme-image" alt="Generated Brat">
+                </div>
+                
+                <div class="result-container" id="result-container">
+                    <button class="download-btn" id="download-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="examples">
+            <h3><i class="fas fa-star"></i> Contoh Teks</h3>
+            <div class="example-items">
+                <div class="example-item" data-text="Selamat Pagi!">
+                    Selamat Pagi!
+                </div>
+                <div class="example-item" data-text="Ohayo Minnasan">
+                    Ohayo Minnasan
+                </div>
+                <div class="example-item" data-text="Konichiwa Minna">
+                    Konichiwa Minna
+                </div>
+                <div class="example-item" data-text="Konbawa Minna">
+                    Konbawa Minna
+                </div>
+                <div class="example-item" data-text="Assalamu'alaikum">
+                    Assalamu'alaikum
+                </div>
+                <div class="example-item" data-text="Waalaikumsalam">
+                    Waalaikumsalam
+                </div>
+                <div class="example-item" data-text="Iri Kidsss Bilangg">
+                    Iri Kidsss Bilangg
+                </div>
+                <div class="example-item" data-text="Hanya Seorang Pemuda Biasa">
+                    Hanya Seorang Pemuda Biasa
+                </div>
+                <div class="example-item" data-text="Hasill Ai Kidsss Jangan Sokkk Kidsss">
+                    Hasill Ai Jangan Sokkk Kidsss
+                </div>
+                <div class="example-item" data-text="Sementara Gw Gacorr">
+                    Sementara Gw Gacorr
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Dibuat Oleh Dewaa Nizamm</p>
+        </footer>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+     <script src="dewaabrat.js"></script>
+</body>
+</html>
